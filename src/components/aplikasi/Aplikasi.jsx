@@ -16,68 +16,69 @@ import teamInboxApp from '../../videos/team-inbox-app.mov'
 import tgCheckout from '../../videos/ecommerce-tg-checkout.mov'
 import waCheckout from '../../videos/ecommerce-wa-checkout.mov'
 import pdip from '../../videos/pdip.mov'
-import pendataanPustakawan from '../../videos/pendataan-pustakawan.mov'
+import pendataanPustakawan from '../../videos/pendataan.mov'
 import lumina from '../../videos/lumina.mp4'
 
 function Aplikasi() {
     const [dataAplikasi] = useState([
-        {
-            linkProjek: 'https://lumina-id.web.app/',
-            titleAplikasi: `Lumina Realtime Messaging App`,
-            deskripsi: 'Messaging App',
-            video: lumina,
-            teknikalSlug: 'lumina',
-            github: 'https://github.com/mohamad-ridwan/lumina',
-            tools: [
-                {
-                    img: 'js.png',
-                    url: 'https://www.javascript.com/'
-                },
-                {
-                    img: 'vue.png',
-                    url: 'https://vuejs.org/guide/introduction.html'
-                },
-                {
-                    img: 'socket.png',
-                    url: 'https://socket.io/'
-                },
-                {
-                    img: 'pinia.png',
-                    url: 'https://pinia.vuejs.org/getting-started.html'
-                },
-                {
-                    img: 'vite.png',
-                    url: 'https://vite.dev/guide/'
-                },
-                {
-                    img: 'tailwindcss.png',
-                    url: 'https://tailwindcss.com/'
-                },
-                {
-                    img: 'nodejs.webp',
-                    url: 'https://nodejs.org/en'
-                },
-                {
-                    img: 'express.png',
-                    url: 'https://expressjs.com/'
-                },
-                {
-                    img: 'mongodb.png',
-                    url: 'https://www.mongodb.com/'
-                },
-                {
-                    img: 'redis.png',
-                    url: 'https://www.redis.io'
-                },
-            ]
-        },
+        // {
+        //     linkProjek: 'https://lumina-id.web.app/',
+        //     titleAplikasi: `Lumina Realtime Messaging App`,
+        //     deskripsi: 'Messaging App',
+        //     video: lumina,
+        //     teknikalSlug: 'lumina',
+        //     github: 'https://github.com/mohamad-ridwan/lumina',
+        //     tools: [
+        //         {
+        //             img: 'js.png',
+        //             url: 'https://www.javascript.com/'
+        //         },
+        //         {
+        //             img: 'vue.png',
+        //             url: 'https://vuejs.org/guide/introduction.html'
+        //         },
+        //         {
+        //             img: 'socket.png',
+        //             url: 'https://socket.io/'
+        //         },
+        //         {
+        //             img: 'pinia.png',
+        //             url: 'https://pinia.vuejs.org/getting-started.html'
+        //         },
+        //         {
+        //             img: 'vite.png',
+        //             url: 'https://vite.dev/guide/'
+        //         },
+        //         {
+        //             img: 'tailwindcss.png',
+        //             url: 'https://tailwindcss.com/'
+        //         },
+        //         {
+        //             img: 'nodejs.webp',
+        //             url: 'https://nodejs.org/en'
+        //         },
+        //         {
+        //             img: 'express.png',
+        //             url: 'https://expressjs.com/'
+        //         },
+        //         {
+        //             img: 'mongodb.png',
+        //             url: 'https://www.mongodb.com/'
+        //         },
+        //         {
+        //             img: 'redis.png',
+        //             url: 'https://www.redis.io'
+        //         },
+        //     ]
+        // },
         {
             linkProjek: 'https://demo.bizappelite.com/store',
             titleAplikasi: `Storefront`,
-            deskripsi: 'Dengan memanfaatkan CSS Module dari fitur Next.JS, Setiap tema dapat memiliki gaya yang unik dan dapat diintegrasikan secara dinamis tanpa mengubah kode dasar aplikasi. Memanfaatkan fitur RSC (React Server Component) untuk mendapatkan performa yang lebih baik.',
+            deskripsi: 'Gangco is a modern, high-speed storefront built to maximize customer engagement through seamless navigation and rapid data delivery. The platform functions as a unified digital ecosystem, strategically designed to accommodate and drive future business expansion.',
             video: storefront,
             teknikalSlug: 'storefront',
             github: 'https://github.com/gangco-io/storefront.git',
+            descTools: 'HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects',
             tools: [
                 {
                     img: 'js.png',
@@ -103,14 +104,23 @@ function Aplikasi() {
                     img: 'tailwindcss.png',
                     url: 'https://tailwindcss.com/'
                 },
+                {
+                    img: 'webpack.png',
+                    url: 'https://webpack.js.org/'
+                },
+                {
+                    img: 'module-federation.png',
+                    url: 'https://module-federation.io/'
+                },
             ]
         },
         {
             linkProjek: 'https://team.realm.chat/login',
             titleAplikasi: `Realmchat - Team Inbox`,
-            deskripsi: 'Messaging App',
+            deskripsi: 'An omnichannel web application designed to centralize customer communications across multiple platforms, including WhatsApp, Instagram, and Telegram. It streamlines support operations, enabling businesses to manage and respond to all consumer interactions seamlessly from a single dashboard.',
             video: realmInbox,
             teknikalSlug: 'realm-inbox',
+            descTools: 'HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects',
             github: 'https://github.com/REALM-CHAT/realm-inbox.git',
             tools: [
                 {
@@ -142,7 +152,8 @@ function Aplikasi() {
         {
             linkProjek: 'https://app.komers.io',
             titleAplikasi: `Komers | Boost Customer Engagement with Komers's Conversational Messaging Platform`,
-            deskripsi: 'E-commerce management dashboard',
+            deskripsi: "An integrated e-commerce management platform designed to reinforce Komers' position as a leading provider of fast checkout and conversational messaging solutions. It empowers business owners with a centralized dashboard to seamlessly manage product catalogs, track real-time customer data, analyze transaction insights, and optimize communication workflows to drive customer engagement.",
+            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects",
             video: komersApp,
             github: 'https://github.com/REALM-CHAT/realmchat-project.git',
             tools: [
@@ -175,8 +186,9 @@ function Aplikasi() {
         {
             linkProjek: 'https://play.google.com/store/apps/details?id=com.udexmedia.realmchat',
             titleAplikasi: `KomChat`,
-            deskripsi: 'Messaging App',
+            deskripsi: 'An integrated messaging app built to enhance customer support efficiency. By consolidating communications from multiple platforms like WhatsApp, Instagram, and Telegram into a single dashboard, it enables businesses to deliver seamless and highly responsive customer service.',
             video: teamInboxApp,
+            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · Ionic Framework · OOP · Git · Component-Based Architecture · State Management · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects",
             github: 'https://github.com/REALM-CHAT/team-inbox-app.git',
             tools: [
                 {
@@ -220,7 +232,8 @@ function Aplikasi() {
         {
             linkProjek: 'https://komers.io/',
             titleAplikasi: 'Komers - Convert Chats into Sales with WhatsApp Commerce',
-            deskripsi: 'Landing Page',
+            deskripsi: `A professional corporate website designed to establish the digital identity and branding of Komers. It effectively communicates the company's core value proposition: providing a streamlined 'boost checkout' solution that helps e-commerce businesses accelerate payment processes, maximize sales conversions, and build trust with prospective clients.`,
+            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects",
             video: komersLanding,
             github: 'https://github.com/REALM-CHAT/komers-landing.git',
             tools: [
@@ -253,7 +266,8 @@ function Aplikasi() {
         {
             linkProjek: 'https://t.me/UdexmediaBot',
             titleAplikasi: 'Telegram Catalog Checkout | Shockingly Simple Checkout - Komers',
-            deskripsi: 'Checkout Catalog Telegram Web View',
+            deskripsi: 'A specialized social-commerce checkout solution that enables direct transactions from Telegram product catalogs. It is designed to maximize sales conversions by simplifying the customer purchasing journey, creating a seamless, fast, and secure bridge between social media discovery and final payment.',
+            descTools:'HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects',
             video: tgCheckout,
             github: 'https://github.com/REALM-CHAT/realm-catalogue-v2.git',
             tools: [
@@ -275,35 +289,36 @@ function Aplikasi() {
                 },
             ]
         },
-        {
-            linkProjek: 'https://wa.komers.io/order/1810811382774829',
-            titleAplikasi: 'WhatsApp Catalog Checkout | Shockingly Simple Checkout - Komers',
-            deskripsi: 'WhatsApp Checkout Catalog',
-            video: waCheckout,
-            github: 'https://github.com/REALM-CHAT/realm-catalogue-v2.git',
-            tools: [
-                {
-                    img: 'js.png',
-                    url: 'https://www.javascript.com/'
-                },
-                {
-                    img: 'ts.png',
-                    url: 'https://www.typescriptlang.org/'
-                },
-                {
-                    img: 'next.png',
-                    url: 'https://nextjs.org/'
-                },
-                {
-                    img: 'tailwindcss.png',
-                    url: 'https://tailwindcss.com/'
-                },
-            ]
-        },
+        // {
+        //     linkProjek: 'https://wa.komers.io/order/1810811382774829',
+        //     titleAplikasi: 'WhatsApp Catalog Checkout | Shockingly Simple Checkout - Komers',
+        //     deskripsi: 'WhatsApp Checkout Catalog',
+        //     video: waCheckout,
+        //     github: 'https://github.com/REALM-CHAT/realm-catalogue-v2.git',
+        //     tools: [
+        //         {
+        //             img: 'js.png',
+        //             url: 'https://www.javascript.com/'
+        //         },
+        //         {
+        //             img: 'ts.png',
+        //             url: 'https://www.typescriptlang.org/'
+        //         },
+        //         {
+        //             img: 'next.png',
+        //             url: 'https://nextjs.org/'
+        //         },
+        //         {
+        //             img: 'tailwindcss.png',
+        //             url: 'https://tailwindcss.com/'
+        //         },
+        //     ]
+        // },
         {
             linkProjek: 'https://pendataan-pustakawan.firebaseapp.com/',
-            titleAplikasi: 'Pendataan Pustakawan',
-            deskripsi: 'Pendataan & direktori Pustakawan',
+            titleAplikasi: 'Librarian Data Collection',
+            deskripsi: 'A centralized directory platform developed for government institutions to manage and oversee regional librarian data. It streamlines workforce administration and provides accurate data visualization, ensuring that stakeholders can easily access, manage, and analyze personnel information across any device.',
+            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects · Node.js · MongoDB · NoSQL · Firebase · Express.js",
             video: pendataanPustakawan,
             github: 'https://github.com/mohamad-ridwan/pendataan-pustakawan.git',
             tools: [
@@ -332,7 +347,8 @@ function Aplikasi() {
         {
             linkProjek: 'https://pdiperjuangan.id/',
             titleAplikasi: 'pdiperjuangan.id',
-            deskripsi: 'Media Website',
+            deskripsi: `An official digital publication platform designed to broadcast news, announcements, and organizational activities. It serves as a reliable and highly accessible informational hub that effectively communicates the organization's initiatives while reflecting its professional standards and brand identity to the public.`,
+            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects",
             video: pdip,
             github: 'https://github.com/mohamad-ridwan',
             tools: [
@@ -414,18 +430,17 @@ function Aplikasi() {
 
     return (
         <>
-            <div className="aplikasi" id='projek'>
+            <div className="aplikasi" id='projects'>
                 <div className="width-aplikasi">
                     <i class="fa-solid fa-code"></i>
                     <h6 className="title-aplikasi">
-                        Pengalaman Projek
+                        Project Experiences
                     </h6>
 
                     <p className="deskripsi-aplikasi">
-                        Projek yang saya bangun selama 2 tahun lebih pengalaman merupakan hasil dari berbagai proyek yang telah saya kerjakan dengan fokus pada pengembangan web menggunakan teknologi modern seperti Next.js, React, dan CSS Modules. Namun ada juga yang Mobile App.
-                        <br /><br /> Dalam proses ini, saya telah menghadapi dan menyelesaikan berbagai tantangan teknis, termasuk penerapan tema dinamis dalam satu aplikasi, optimasi performa, serta pengelolaan komponen yang efisien.
+                        With over 4 years of experience as an Angular Frontend Engineer, I have designed and developed various large-scale web applications and enterprise backoffice systems. I specialize in creating modular, high-performance interfaces while strictly adhering to OOP principles and standard development architectures such as MVVM and MVC.
                         <br /><br />
-                        Untuk pengalaman Teknikal lengkap saya, Bapak/Ibu bisa melihat melalui setiap tombol di projek yang ada di bawah ini. Di setiap projek terdapat video demo dan juga link ke Github saya.
+                        Each project below represents my dedication to code quality, performance, and an optimal user experience.
                     </p>
 
                     <div className="column-card-aplikasi">
@@ -442,6 +457,7 @@ function Aplikasi() {
                                     mouseLeave={() => setIdx(null)}
                                     displayHover={idx === i ? 'flex' : 'none'}
                                     tools={e.tools}
+                                    descTools={e.descTools}
                                     teknikalSlug={e?.teknikalSlug}
                                 />
                             )

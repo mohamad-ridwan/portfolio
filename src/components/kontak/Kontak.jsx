@@ -82,7 +82,7 @@ function Kontak() {
 
     return (
         <>
-            <div className="kontak" id='kontak'>
+            <div className="kontak" id='contact'>
                 <div className="width-kontak">
                     <div className="wrapp-google-maps">
                         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7928.985849919385!2d106.79462772110102!3d-6.459057920540529!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69e9e7ede517f7%3A0xb8953bf5dd0f86f1!2sJl.%20Sunan%20Muria%20IV%2C%20Pabuaran%2C%20Kec.%20Bojong%20Gede%2C%20Bogor%2C%20Jawa%20Barat%2016921!5e0!3m2!1sid!2sid!4v1637844448487!5m2!1sid!2sid" width="100%" style={{
@@ -91,21 +91,21 @@ function Kontak() {
                     </div>
                     <div className="form-kontak">
                         <h6 className="title-kontak">
-                            Kontak Saya
+                            Contact Me
                         </h6>
                         <p className="deskripsi-kontak">
-                            Jika Bapak/Ibu tertarik dengan posisi dan kemampuan yang Saya miliki, dapat hubungi Saya melalui kontak dibawah ini.
+                            If you are interested in the position and skills I possess, you can contact me through the contact information below.
                         </p>
 
                         <div className="column-input">
-                            <label htmlFor="label" className="label-input">Nama</label>
+                            <label htmlFor="label" className="label-input">Name</label>
                             <input type="text" name='nama' className="input" onChange={changeInput} value={formData.nama} />
                             <p className="error-message">
                                 {errMessage && errMessage.nama}
                             </p>
                         </div>
                         <div className="column-input">
-                            <label htmlFor="label" className="label-input">Perusahaan</label>
+                            <label htmlFor="label" className="label-input">Company</label>
                             <input type="text" name='company' className="input" onChange={changeInput} value={formData.company} />
                             <p className="error-message">
                                 {errMessage && errMessage.company}
@@ -119,7 +119,7 @@ function Kontak() {
                             </p>
                         </div>
                         <div className="column-input">
-                            <label htmlFor="label" className="label-input">Pesan</label>
+                            <label htmlFor="label" className="label-input">Message</label>
                             <textarea name="pesan" id="" cols="30" rows="10" className='input' onChange={changeInput}></textarea>
                             <p className="error-message">
                                 {errMessage && errMessage.pesan}

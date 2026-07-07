@@ -1,4 +1,3 @@
-import React from 'react'
 import './Profile.scss'
 import imgProfile from '../../images/profile.svg'
 
@@ -16,21 +15,23 @@ function Profile() {
                             />
                             <div>
                                 <h6 className="title-profile">
-                                    Hi, Saya Ridwan.
+                                    Hi, I'm Ridwan.
                                     <br />
-                                    Front End Developer.
+                                    Frontend Engineer.
                                 </h6>
                             </div>
                         </div>
                         <p className="deskripsi-profile">
-                            Nama lengkap saya Mohamad Ridwan Apriyadi. Saya berpengalaman di Front End Developer sudah 2 tahun lebih. Saya fokus pada pengembangan aplikasi e-commerce, dengan fokus pada pengoptimalan performa rendering antarmuka pengguna dan menciptakan pengalaman pengguna yang cepat. <br /><br />Motto : "Dengan menerapkan prinsip Clean Code, hal ini yang dapat memotivasi saya untuk selalu menganalisis kode dan mencegah kode logic atau komponen yang duplikasi." Dari motivasi ini, mendorong saya untuk selalu berpikir dalam teknis di setiap kasus.
+                            Angular Frontend Engineer with 4+ years of experience in developing scalable, enterprise-grade web applications using Angular and TypeScript. Proven expertise in building modular, maintainable, and high-performance front-end systems following MVVM/MVC architecture, OOP principles, and strict development standards.
+                            <br /><br />
+                            Experienced in translating business requirements, wireframes, and user flows into production-ready applications, with strong collaboration in Agile environments using Jira and Confluence. Skilled in developing structured backoffice and dashboard systems with a focus on code quality, performance optimization, and design consistency.
                         </p>
                         <div className="column-btn-profile">
-                            <a href='#kontak' className="btn-profile btn-work">
-                                Bekerja Dengan Saya
+                            <a href='#contact' className="btn-profile btn-work">
+                                Hire Me
                             </a>
-                            <a href='#projek' className="btn-profile btn-projek">
-                                Lihat Projek Saya
+                            <a href='#projects' className="btn-profile btn-projek">
+                                See My Projects
                             </a>
                         </div>
                     </div>

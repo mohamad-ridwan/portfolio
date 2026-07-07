@@ -75,5 +75,31 @@
                 max-width: 80px;
             }
         }
+
+        .column-list-skills-text{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            list-style: none;
+            margin-top: 60px;
+            gap: 12px;
+
+            .list-skills-text{
+                padding: 10px 20px;
+                background-color: rgba(255, 255, 255, 0.05);
+                color: #fff;
+                border-radius: 20px;
+                font-size: 14px;
+                font-weight: 500;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                transition: all 0.3s ease;
+
+                &:hover {
+                    background-color: rgba(255, 255, 255, 0.1);
+                    transform: translateY(-2px);
+                    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+                }
+            }
+        }
     }
 }

@@ -4,7 +4,7 @@ import './Card.scss'
 import Icons from '../icons/Icons'
 import { Link } from 'react-router-dom'
 
-function Card({ linkProjek, titleAplikasi, deskripsi, video, mouseOver, mouseLeave, displayHover, linkGithub, tools, teknikalSlug }) {
+function Card({ linkProjek, titleAplikasi, deskripsi, video, mouseOver, mouseLeave, displayHover, linkGithub, tools, teknikalSlug, descTools }) {
     return (
         <>
             <div className="card"
@@ -24,26 +24,27 @@ function Card({ linkProjek, titleAplikasi, deskripsi, video, mouseOver, mouseLea
                         }}>
                             {titleAplikasi}
                         </h6>
-                        {teknikalSlug && 
+                        {/* {teknikalSlug && 
                         <Link to={`/teknikal/${teknikalSlug}`} className="teknikal-btn">
                             Lihat Teknikal
-                        </Link>}
-                        <h5 className='language-title'>Languages and Tools</h5>
-                        <div className='tools'>
+                        </Link>} */}
+                        <h5 className='language-title'>Skills</h5>
+                        {/* <div className='tools'>
                             {tools?.map((tool, i) => {
                                 return (
                                     <Icons key={i} img={tool.img} url={tool.url} />
                                 )
                             })}
-                        </div>
+                        </div> */}
+                        <p className="deskripsi-aplikasi-card">{descTools}</p>
                         <hr style={{
                             marginTop: '10px',
                             marginBottom: '10px',
                         }}/>
                         <p className="deskripsi-aplikasi-card">{deskripsi}</p>
-                        <a target='_blank' href={linkGithub} className='btn-github'>
+                        {/* <a target='_blank' href={linkGithub} className='btn-github'>
                             <img src={github} alt="" className="img-github" />
-                        </a>
+                        </a> */}
                     </div>
                 </div>
             </div>

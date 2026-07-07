@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "portfolio-ridwan",
     "public": "build",
     "ignore": [
       "firebase.json",

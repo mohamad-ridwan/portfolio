@@ -25,7 +25,7 @@ return (
     <Profile />
       <Aplikasi />
       <Skills />
-      <CareerFocus />
+      {/* <CareerFocus /> */}
       <Organisasi />
       {/* <Story /> */}
       <Kontak />

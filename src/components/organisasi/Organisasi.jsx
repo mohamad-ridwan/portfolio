@@ -8,14 +8,14 @@ export default function Organisasi() {
             img: 'udex.jpeg',
             url: 'https://udexmedia.com/'
         },
-        {
-            img: 'gangco.jpeg',
-            url: 'https://github.com/gangco-io'
-        },
-        {
-            img: 'komers.jpeg',
-            url: 'https://github.com/REALM-CHAT'
-        },
+        // {
+        //     img: 'gangco.jpeg',
+        //     url: 'https://github.com/gangco-io'
+        // },
+        // {
+        //     img: 'komers.jpeg',
+        //     url: 'https://github.com/REALM-CHAT'
+        // },
         {
             img: 'perpus.jpg',
             url: 'https://kotabogor.go.id'
@@ -29,47 +29,47 @@ export default function Organisasi() {
         {
             img: 'udex.jpeg',
             url: 'https://udexmedia.com/',
-            pt: 'UDEX MEDIA',
+            pt: 'PT. UDEX MEDIA',
             deskripsi: <>
                 <p style={{
                     textAlign: 'start',
                     opacity: 0.7,
                     fontSize: '14px'
                 }}>
-                    Front End Developer
+                    Frontend Engineer
                 </p>
             </>,
-            date: '2024 - 2025',
+            date: '2024 - 2026',
             dateIcon: <i class="fa-solid fa-calendar-days" style={{ fontSize: '14px', opacity: 0.7 }}></i>
         },
-        {
-            img: 'gangco.jpeg',
-            url: 'https://github.com/gangco-io',
-            pt: 'Gangco',
-            deskripsi: <p style={{
-                textAlign: 'start',
-                opacity: 0.7,
-                fontSize: '14px'
-            }}>
-                Front End Developer
-            </p>,
-            dateIcon: <i class="fa-solid fa-calendar-days" style={{ fontSize: '14px', opacity: 0.7 }}></i>,
-            date: '2024 - 2025'
-        },
-        {
-            img: 'komers.jpeg',
-            url: 'https://github.com/REALM-CHAT',
-            pt: 'Komers',
-            dateIcon: <i class="fa-solid fa-calendar-days" style={{ fontSize: '14px', opacity: 0.7 }}></i>,
-            deskripsi: <p style={{
-                textAlign: 'start',
-                opacity: 0.7,
-                fontSize: '14px'
-            }}>
-                Web Front End Developer & Mobile Android Developer
-            </p>,
-            date: '2024 - 2025'
-        },
+        // {
+        //     img: 'gangco.jpeg',
+        //     url: 'https://github.com/gangco-io',
+        //     pt: 'Gangco',
+        //     deskripsi: <p style={{
+        //         textAlign: 'start',
+        //         opacity: 0.7,
+        //         fontSize: '14px'
+        //     }}>
+        //         Front End Developer
+        //     </p>,
+        //     dateIcon: <i class="fa-solid fa-calendar-days" style={{ fontSize: '14px', opacity: 0.7 }}></i>,
+        //     date: '2024 - 2025'
+        // },
+        // {
+        //     img: 'komers.jpeg',
+        //     url: 'https://github.com/REALM-CHAT',
+        //     pt: 'Komers',
+        //     dateIcon: <i class="fa-solid fa-calendar-days" style={{ fontSize: '14px', opacity: 0.7 }}></i>,
+        //     deskripsi: <p style={{
+        //         textAlign: 'start',
+        //         opacity: 0.7,
+        //         fontSize: '14px'
+        //     }}>
+        //         Web Front End Developer & Mobile Android Developer
+        //     </p>,
+        //     date: '2024 - 2025'
+        // },
         {
             img: 'perpus.jpg',
             url: 'https://kotabogor.go.id',
@@ -80,9 +80,9 @@ export default function Organisasi() {
                 opacity: 0.7,
                 fontSize: '14px'
             }}>
-                Full Stack Developer (Internship)
+                Frontend Engineer
             </p>,
-            date: '03/2023 - 09/2023'
+            date: '2022 - 2023'
         },
         {
             img: 'pdip.png',
@@ -94,7 +94,7 @@ export default function Organisasi() {
                 opacity: 0.7,
                 fontSize: '14px'
             }}>
-                Front End Developer
+                Frontend Engineer
             </p>,
             date: '01/2020 - 12/2020'
         }
@@ -102,14 +102,14 @@ export default function Organisasi() {
 
     return (
         <>
-            <div className="organisasi" id='organisasi-dan-pekerjaan'>
+            <div className="organisasi" id='organizations-and-career'>
                 <div className="width-organisasi">
                     <i class="fa-solid fa-sitemap"></i>
                     <h6 className="title-organisasi">
-                        Organisasi & Pekerjaan
+                        Enterprises
                     </h6>
                     <p className="deskripsi-organisasi">
-                        Pengalaman saya selama 2 tahun lebih ada di perusahaan, organisasi dan partai.
+                        With over three years of professional experience, I have contributed to various corporate environments, organizations, and political parties.
                     </p>
 
                     <ul className="column-list-organisasi">
@@ -138,7 +138,7 @@ export default function Organisasi() {
                         <h3 style={{
                             textAlign: 'start',
                             color: '#fff'
-                        }}>Catatan Pengalaman</h3>
+                        }}>Experience Records</h3>
                         <div style={{
                             display: 'flex',
                             flexDirection: 'row',

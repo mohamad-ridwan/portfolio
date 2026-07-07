@@ -25,23 +25,23 @@ function NavbarMobile() {
                         minHeight: active ? '180px' : '0px'
                     }}>
                         <li className="list-menu-navbar">
-                                <Link to="/#projek" className="name-menu">
-                                Projek
+                                <Link to="/#projects" className="name-menu">
+                                Projects
                                 </Link>
                             </li>
                             <li className="list-menu-navbar">
                             <Link to="/#skills" className="name-menu">
-                            Keahlian
+                            Skills
                                 </Link>
                             </li>
-                            <li className="list-menu-navbar">
-                            <Link to="/#fokus-dan-tujuan-karir" className="name-menu">
-                            Fokus & Tujuan Karir
+                            {/* <li className="list-menu-navbar">
+                            <Link to="/#career-focus" className="name-menu">
+                            Career Focus
                                 </Link>
-                            </li>
+                            </li> */}
                             <li className="list-menu-navbar">
-                            <Link to="/#organisasi-dan-pekerjaan" className="name-menu">
-                            Organisasi & Pekerjaan
+                            <Link to="/#organizations-and-career" className="name-menu">
+                            Organizations & Career
                                 </Link>
                             </li>
                         {/* <li className="list-menu-navbar">
@@ -50,8 +50,8 @@ function NavbarMobile() {
                             </a>
                         </li> */}
                         <li className="list-menu-navbar">
-                            <a href="#kontak" className="button-hire-me">
-                                Bekerja Dengan Saya <i class="fa-solid fa-arrow-right"></i>
+                            <a href="#contact" className="button-hire-me">
+                                Hire Me <i class="fa-solid fa-arrow-right"></i>
                             </a>
                         </li>
                     </ul>
