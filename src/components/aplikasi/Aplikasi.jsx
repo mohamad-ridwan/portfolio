@@ -78,7 +78,7 @@ function Aplikasi() {
             video: storefront,
             teknikalSlug: 'storefront',
             github: 'https://github.com/gangco-io/storefront.git',
-            descTools: 'HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects',
+            descTools: 'HTML · CSS · Bootstrap · Tailwind CSS · JavaScript (ES6+) · TypeScript · React.js · Next.js · Component-Based Architecture · State Management · Code Splitting · Micro Frontend · Module Federation · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · Redux Toolkit · React Query',
             tools: [
                 {
                     img: 'js.png',
@@ -120,7 +120,7 @@ function Aplikasi() {
             deskripsi: 'An omnichannel web application designed to centralize customer communications across multiple platforms, including WhatsApp, Instagram, and Telegram. It streamlines support operations, enabling businesses to manage and respond to all consumer interactions seamlessly from a single dashboard.',
             video: realmInbox,
             teknikalSlug: 'realm-inbox',
-            descTools: 'HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects',
+            descTools: 'HTML · CSS · Bootstrap · Tailwind CSS · JavaScript (ES6+) · TypeScript · React.js · Next.js · Responsive Web Design · Git · Component-Based Architecture · State Management · Code Splitting · Micro Frontend · Module Federation · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · Redux Toolkit · React Query',
             github: 'https://github.com/REALM-CHAT/realm-inbox.git',
             tools: [
                 {
@@ -153,7 +153,7 @@ function Aplikasi() {
             linkProjek: 'https://app.komers.io',
             titleAplikasi: `Komers | Boost Customer Engagement with Komers's Conversational Messaging Platform`,
             deskripsi: "An integrated e-commerce management platform designed to reinforce Komers' position as a leading provider of fast checkout and conversational messaging solutions. It empowers business owners with a centralized dashboard to seamlessly manage product catalogs, track real-time customer data, analyze transaction insights, and optimize communication workflows to drive customer engagement.",
-            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects",
+            descTools: "HTML · CSS · Bootstrap · Tailwind CSS · JavaScript (ES6+) · TypeScript · React.js · Next.js · Redux Toolkit · React Query · Responsive Web Design · Git · Component-Based Architecture · State Management · Code Splitting · Micro Frontend · Module Federation · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation",
             video: komersApp,
             github: 'https://github.com/REALM-CHAT/realmchat-project.git',
             tools: [
@@ -188,7 +188,7 @@ function Aplikasi() {
             titleAplikasi: `KomChat`,
             deskripsi: 'An integrated messaging app built to enhance customer support efficiency. By consolidating communications from multiple platforms like WhatsApp, Instagram, and Telegram into a single dashboard, it enables businesses to deliver seamless and highly responsive customer service.',
             video: teamInboxApp,
-            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · Ionic Framework · OOP · Git · Component-Based Architecture · State Management · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects",
+            descTools: "HTML · CSS · Bootstrap · Tailwind CSS · JavaScript (ES6+) · TypeScript · React.js · React Native · Git · Component-Based Architecture · State Management · Redux Toolkit · React Query · Code Splitting · Micro Frontend · Module Federation · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation",
             github: 'https://github.com/REALM-CHAT/team-inbox-app.git',
             tools: [
                 {
@@ -233,7 +233,7 @@ function Aplikasi() {
             linkProjek: 'https://komers.io/',
             titleAplikasi: 'Komers - Convert Chats into Sales with WhatsApp Commerce',
             deskripsi: `A professional corporate website designed to establish the digital identity and branding of Komers. It effectively communicates the company's core value proposition: providing a streamlined 'boost checkout' solution that helps e-commerce businesses accelerate payment processes, maximize sales conversions, and build trust with prospective clients.`,
-            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects",
+            descTools: "HTML · CSS · Bootstrap · Tailwind CSS · JavaScript (ES6+) · TypeScript · React.js · Next.js · Responsive Web Design · Git · Component-Based Architecture · State Management · Code Splitting · Micro Frontend · Module Federation · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · Redux Toolkit · React Query",
             video: komersLanding,
             github: 'https://github.com/REALM-CHAT/komers-landing.git',
             tools: [
@@ -267,7 +267,7 @@ function Aplikasi() {
             linkProjek: 'https://t.me/UdexmediaBot',
             titleAplikasi: 'Telegram Catalog Checkout | Shockingly Simple Checkout - Komers',
             deskripsi: 'A specialized social-commerce checkout solution that enables direct transactions from Telegram product catalogs. It is designed to maximize sales conversions by simplifying the customer purchasing journey, creating a seamless, fast, and secure bridge between social media discovery and final payment.',
-            descTools:'HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects',
+            descTools: 'HTML · CSS · Bootstrap · Tailwind CSS · JavaScript (ES6+) · TypeScript · React.js · Next.js · Responsive Web Design · Git · Component-Based Architecture · State Management · Code Splitting · Micro Frontend · Module Federation · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · Redux Toolkit · React Query',
             video: tgCheckout,
             github: 'https://github.com/REALM-CHAT/realm-catalogue-v2.git',
             tools: [
@@ -318,7 +318,7 @@ function Aplikasi() {
             linkProjek: 'https://pendataan-pustakawan.firebaseapp.com/',
             titleAplikasi: 'Librarian Data Collection',
             deskripsi: 'A centralized directory platform developed for government institutions to manage and oversee regional librarian data. It streamlines workforce administration and provides accurate data visualization, ensuring that stakeholders can easily access, manage, and analyze personnel information across any device.',
-            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Module Federation · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects · Node.js · MongoDB · NoSQL · Firebase · Express.js",
+            descTools: "HTML · CSS · Bootstrap · Tailwind CSS · JavaScript (ES6+) · TypeScript · React.js · Next.js · Responsive Web Design · Git · Component-Based Architecture · State Management · Code Splitting · Micro Frontend · Module Federation · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · Redux Toolkit · React Query · Node.js · MongoDB · NoSQL · Firebase · Express.js",
             video: pendataanPustakawan,
             github: 'https://github.com/mohamad-ridwan/pendataan-pustakawan.git',
             tools: [
@@ -348,7 +348,7 @@ function Aplikasi() {
             linkProjek: 'https://pdiperjuangan.id/',
             titleAplikasi: 'pdiperjuangan.id',
             deskripsi: `An official digital publication platform designed to broadcast news, announcements, and organizational activities. It serves as a reliable and highly accessible informational hub that effectively communicates the organization's initiatives while reflecting its professional standards and brand identity to the public.`,
-            descTools: "HTML · CSS · Bootstrap · JavaScript (ES6+) · TypeScript · Angular · OOP · Responsive Web Design · Git · Component-Based Architecture · State Management · Material Design · Code Splitting · Micro Frontend · Monorepo · Domain-Driven Design · MVC or MVVM · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · NgRx Store · NgRx Effects",
+            descTools: "HTML · CSS · Bootstrap · Tailwind CSS · JavaScript (ES6+) · TypeScript · React.js · Next.js · Responsive Web Design · Git · Component-Based Architecture · State Management · Code Splitting · Micro Frontend · Agile/Scrum · Jira · Confluence · Figma · Unit Testing · Technical Documentation · Redux Toolkit · React Query",
             video: pdip,
             github: 'https://github.com/mohamad-ridwan',
             tools: [
@@ -438,7 +438,7 @@ function Aplikasi() {
                     </h6>
 
                     <p className="deskripsi-aplikasi">
-                        With over 4 years of experience as an Angular Frontend Engineer, I have designed and developed various large-scale web applications and enterprise backoffice systems. I specialize in creating modular, high-performance interfaces while strictly adhering to OOP principles and standard development architectures such as MVVM and MVC.
+                        With over 4 years of experience as an React.js Frontend Engineer, I have designed and developed various large-scale web applications and enterprise backoffice systems. I specialize in creating modular, high-performance interfaces with optimization and strict development standards.
                         <br /><br />
                         Each project below represents my dedication to code quality, performance, and an optimal user experience.
                     </p>
