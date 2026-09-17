@@ -39,7 +39,7 @@ export default function Organisasi() {
                     Frontend Engineer
                 </p>
             </>,
-            date: '2024 - 2026',
+            date: '01/2024 - 02/2026',
             dateIcon: <i class="fa-solid fa-calendar-days" style={{ fontSize: '14px', opacity: 0.7 }}></i>
         },
         // {
@@ -82,7 +82,7 @@ export default function Organisasi() {
             }}>
                 Frontend Engineer
             </p>,
-            date: '2022 - 2023'
+            date: '12/2022 - 11/2023'
         },
         {
             img: 'pdip.png',
@@ -96,7 +96,7 @@ export default function Organisasi() {
             }}>
                 Frontend Engineer
             </p>,
-            date: '01/2020 - 12/2020'
+            date: '01/2019 - 08/2021'
         }
     ]
 

@@ -438,7 +438,7 @@ function Aplikasi() {
                     </h6>
 
                     <p className="deskripsi-aplikasi">
-                        With over 4 years of experience as an React.js Frontend Engineer, I have designed and developed various large-scale web applications and enterprise backoffice systems. I specialize in creating modular, high-performance interfaces with optimization and strict development standards.
+                        With over 5 years of experience as an React.js Frontend Engineer, I have designed and developed various large-scale web & mobile applications and enterprise backoffice systems. I specialize in creating modular, high-performance interfaces with optimization and strict development standards.
                         <br /><br />
                         Each project below represents my dedication to code quality, performance, and an optimal user experience.
                     </p>
